@@ -852,6 +852,54 @@
       "aktualni_snimek": 133,
       "detail": true,
       "hotovo": true
+    },
+    {
+      "id": "3055_hd_sn019_vojtech",
+      "kniha": "3055",
+      "farnost": "Němčičky",
+      "popis": "FRONTA #8 PRIORITA 1 (GEN 7): HD sn. 19 — narození P305 Terezie Šlancarové 21. 10. 1874 (pag. 34, ověření otce P181 Mariany Vojtěchové)",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/2981",
+      "od_snimku": 19,
+      "do_snimku": 19,
+      "aktualni_snimek": 19,
+      "detail": true,
+      "hotovo": false
+    },
+    {
+      "id": "3057_hd_sn030_komarek",
+      "kniha": "3057",
+      "farnost": "Němčičky",
+      "popis": "FRONTA #8 PRIORITA 2 (GEN 7): HD sn. 30 — sňatek P124 Františka Komárka st. 17. 11. 1891 (čitelné jméno obce původu P140 Šebestiána Komárka a P141 Salomeny Jeřábkové)",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/13564",
+      "od_snimku": 30,
+      "do_snimku": 30,
+      "aktualni_snimek": 30,
+      "detail": true,
+      "hotovo": false
+    },
+    {
+      "id": "3055_nemcicky_n_1870_1899_hd",
+      "kniha": "3055",
+      "farnost": "Němčičky",
+      "popis": "FRONTA #8 (KROK 2): Kompletní HD přestažení Narození Němčičky 1870–1899 (kvalita Gen 4–6 + sourozenci)",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/2981",
+      "od_snimku": 1,
+      "do_snimku": 250,
+      "aktualni_snimek": 1,
+      "detail": true,
+      "hotovo": false
+    },
+    {
+      "id": "3057_nemcicky_o_1874_1949_hd",
+      "kniha": "3057",
+      "farnost": "Němčičky",
+      "popis": "FRONTA #8 (KROK 3): Kompletní HD přestažení Oddaní Němčičky 1874–1949 (kvalita Gen 4–6 + sňatky)",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/13564",
+      "od_snimku": 1,
+      "do_snimku": 250,
+      "aktualni_snimek": 1,
+      "detail": true,
+      "hotovo": false
     }
   ]
 }
