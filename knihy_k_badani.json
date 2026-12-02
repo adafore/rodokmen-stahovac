@@ -909,9 +909,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/4934",
       "od_snimku": 1,
       "do_snimku": 320,
-      "aktualni_snimek": 315,
+      "aktualni_snimek": 321,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     },
     {
       "id": "2753_klobouky_o_1822_1860_hd",
@@ -921,7 +921,7 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2754",
       "od_snimku": 1,
       "do_snimku": 120,
-      "aktualni_snimek": 1,
+      "aktualni_snimek": 57,
       "detail": true,
       "hotovo": false
     },
