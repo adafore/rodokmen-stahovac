@@ -933,9 +933,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2745",
       "od_snimku": 1,
       "do_snimku": 94,
-      "aktualni_snimek": 85,
+      "aktualni_snimek": 95,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     }
   ]
 }
