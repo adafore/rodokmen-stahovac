@@ -861,9 +861,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2981",
       "od_snimku": 19,
       "do_snimku": 19,
-      "aktualni_snimek": 19,
+      "aktualni_snimek": 20,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     },
     {
       "id": "3057_hd_sn030_komarek",
@@ -873,9 +873,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/13564",
       "od_snimku": 30,
       "do_snimku": 30,
-      "aktualni_snimek": 30,
+      "aktualni_snimek": 31,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     },
     {
       "id": "3055_nemcicky_n_1870_1899_hd",
@@ -885,7 +885,7 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2981",
       "od_snimku": 1,
       "do_snimku": 250,
-      "aktualni_snimek": 1,
+      "aktualni_snimek": 61,
       "detail": true,
       "hotovo": false
     },
