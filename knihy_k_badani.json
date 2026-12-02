@@ -921,9 +921,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2754",
       "od_snimku": 1,
       "do_snimku": 120,
-      "aktualni_snimek": 57,
+      "aktualni_snimek": 94,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     },
     {
       "id": "2745_klobouky_n_1838_1855_hd",
@@ -933,7 +933,7 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/2745",
       "od_snimku": 1,
       "do_snimku": 94,
-      "aktualni_snimek": 1,
+      "aktualni_snimek": 24,
       "detail": true,
       "hotovo": false
     }
