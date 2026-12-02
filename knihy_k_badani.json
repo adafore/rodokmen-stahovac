@@ -897,9 +897,9 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/13564",
       "od_snimku": 1,
       "do_snimku": 250,
-      "aktualni_snimek": 101,
+      "aktualni_snimek": 150,
       "detail": true,
-      "hotovo": false
+      "hotovo": true
     },
     {
       "id": "5182_cejkovice_n_1836_1878_hd",
@@ -909,7 +909,7 @@
       "url": "https://www.mza.cz/actapublica/matrika/detail/4934",
       "od_snimku": 1,
       "do_snimku": 320,
-      "aktualni_snimek": 1,
+      "aktualni_snimek": 12,
       "detail": true,
       "hotovo": false
     },
