@@ -900,6 +900,42 @@
       "aktualni_snimek": 1,
       "detail": true,
       "hotovo": false
+    },
+    {
+      "id": "5182_cejkovice_n_1836_1878_hd",
+      "kniha": "5182",
+      "farnost": "Čejkovice",
+      "popis": "FRONTA #9 PRIORITA 1 (GEN 5): Čejkovice Narození 1836–1878 (sn. 1–320) — přesná narození P42 Martina Cvana st. (*~1857) a P164 Bartoloměje Stávka st. (*1853–1860)",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/4934",
+      "od_snimku": 1,
+      "do_snimku": 320,
+      "aktualni_snimek": 1,
+      "detail": true,
+      "hotovo": false
+    },
+    {
+      "id": "2753_klobouky_o_1822_1860_hd",
+      "kniha": "2753",
+      "farnost": "Klobouky u Brna",
+      "popis": "FRONTA #9 PRIORITA 2 (GEN 7-8): Klobouky u Brna Oddaní 1822–1860 (sn. 1–120) — sňatky P7×P8 Veselý/Halmová, P80×P81 Dobrovolný/Svobodová, P26×P27 Tihlařík + rodiče 8. gen.",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/2754",
+      "od_snimku": 1,
+      "do_snimku": 120,
+      "aktualni_snimek": 1,
+      "detail": true,
+      "hotovo": false
+    },
+    {
+      "id": "2745_klobouky_n_1838_1855_hd",
+      "kniha": "2745",
+      "farnost": "Klobouky u Brna",
+      "popis": "FRONTA #9 PRIORITA 3 (GEN 6): Klobouky u Brna Narození 1838–1855 (sn. 1–94) — přesná narození P22 Františka Dobrovolného, P23 Mariany Veselé, P24 Františka Tihlaříka",
+      "url": "https://www.mza.cz/actapublica/matrika/detail/2745",
+      "od_snimku": 1,
+      "do_snimku": 94,
+      "aktualni_snimek": 1,
+      "detail": true,
+      "hotovo": false
     }
   ]
 }
